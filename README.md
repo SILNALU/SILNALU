@@ -10,11 +10,11 @@ I build dashboards that tell a clear story, so teams know what to do next.
 
 | Question | Tools | What I found |
 | --- | --- | --- |
-| [Who is likely to leave the company?](https://github.com/SILNALU/predicting-staff-turnover) | Python, scikit-learn | A balanced model finds 84% of leavers. The standard one finds 19%. |
-| [How do casual riders and members use shared bikes?](https://github.com/SILNALU/bike-share-casual-vs-members) | R, tidyverse | Casual rides last 3.3 times longer and peak at the weekend. |
-| [How long do people keep using a fitness tracker?](https://github.com/SILNALU/fitness-tracker-engagement) | R, tidyverse | Only 5 of 34 people tracked for 15 days or more. |
+| [Who is likely to leave the company?](https://github.com/SILNALU/predicting-staff-turnover) | Python, scikit-learn | Three groups make up 90% of departures. A random forest finds 92% of leavers, with 4 false alarms. |
+| [How do casual riders and members use shared bikes?](https://github.com/SILNALU/bike-share-casual-vs-members) | R, tidyverse | Almost half of casual rides happen at the weekend, and they last almost three times longer. |
+| [Do people give up on fitness trackers after two weeks?](https://github.com/SILNALU/fitness-tracker-engagement) | R, tidyverse | One file said yes. A second one showed that 29 of 34 people wore it for 15 days or more. |
 
-**In progress:** a tool that compares buying with renting in Tweed and the southern Gold Coast.
+**In progress:** a Power BI tool that compares buying with renting in Tweed and the southern Gold Coast.
 
 ## Certifications
 
