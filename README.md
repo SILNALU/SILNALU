@@ -1,4 +1,4 @@
-# Silvia Navio
+<img src="header.svg" alt="Silvia Navio" width="100%">
 
 **Data Analyst, Microsoft Certified in Power BI**
 
