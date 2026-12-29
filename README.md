@@ -30,4 +30,4 @@ I build dashboards that tell a clear story, so teams know what to do next.
 
 ## Contact
 
-silvianavioluque@gmail.com
+silvianavio.data@gmail.com
