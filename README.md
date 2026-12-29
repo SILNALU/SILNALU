@@ -2,7 +2,9 @@
 
 **Data Analyst, Microsoft Certified in Power BI**
 
-Gold Coast, QLD, or remote. Full working rights in Australia.
+Power BI (DAX, Power Query) · SQL · Python · R
+
+Open to Junior Data Analyst and Power BI Analyst roles on the Gold Coast, QLD, or remote. Full working rights in Australia.
 
 I build dashboards that tell a clear story, so teams know what to do next.
 
@@ -14,7 +16,10 @@ I build dashboards that tell a clear story, so teams know what to do next.
 | [How do casual riders and members use shared bikes?](https://github.com/SILNALU/bike-share-casual-vs-members) | R, tidyverse | Almost half of casual rides happen at the weekend, and they last almost three times longer. |
 | [Do people give up on fitness trackers after two weeks?](https://github.com/SILNALU/fitness-tracker-engagement) | R, tidyverse | One file said yes. A second one showed that 29 of 34 people wore it for 15 days or more. |
 
-**In progress:** a Power BI tool that compares buying with renting in Tweed and the southern Gold Coast.
+**In progress, both in Power BI:**
+
+- Should a mine change engine oil by the calendar or by engine hours?
+- Is it better to buy or rent in Tweed and the southern Gold Coast?
 
 ## Certifications
 
