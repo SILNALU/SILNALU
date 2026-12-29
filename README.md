@@ -24,9 +24,10 @@ I build dashboards that tell a clear story, so teams know what to do next.
 ## Certifications
 
 - Microsoft Certified: Power BI Data Analyst Associate (PL-300), 2026
-- Google Advanced Data Analytics, 2025
-- Google Business Intelligence, 2025
-- Google Data Analytics, 2024
+- [Google Advanced Data Analytics](https://www.coursera.org/account/accomplishments/specialization/SP2OCVRHKCZV), 2026
+- [Learn SQL Basics for Data Science](https://www.coursera.org/account/accomplishments/specialization/PQKFN45AZMF3), University of California, Davis, 2026
+- [Google Business Intelligence](https://www.coursera.org/account/accomplishments/specialization/0303POWPJATE), 2025
+- [Google Data Analytics](https://www.coursera.org/account/accomplishments/specialization/T12QTBEZZGIV), 2025
 
 ## Contact
 
