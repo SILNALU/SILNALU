@@ -23,7 +23,7 @@ I build dashboards that tell a clear story, so teams know what to do next.
 
 ## Certifications
 
-- Microsoft Certified: Power BI Data Analyst Associate (PL-300), 2026
+- [Microsoft Certified: Power BI Data Analyst Associate (PL-300)](https://learn.microsoft.com/en-us/users/silvianavioluque-6319/credentials/FFA28390E3D73BF2), 2026
 - [Google Advanced Data Analytics](https://www.coursera.org/account/accomplishments/specialization/SP2OCVRHKCZV), 2026
 - [Learn SQL Basics for Data Science](https://www.coursera.org/account/accomplishments/specialization/PQKFN45AZMF3), University of California, Davis, 2026
 - [Google Business Intelligence](https://www.coursera.org/account/accomplishments/specialization/0303POWPJATE), 2025
