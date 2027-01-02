@@ -4,7 +4,7 @@
 
 Power BI (DAX, Power Query) · SQL · Python · R
 
-Open to Junior Data Analyst and Power BI Analyst roles on the Gold Coast, QLD, or remote. Full working rights in Australia.
+Open to Data Analyst, Power BI Analyst and Reporting Analyst roles on the Gold Coast, QLD, or remote. Full working rights in Australia.
 
 I build dashboards that tell a clear story, so teams know what to do next.
 
@@ -12,14 +12,11 @@ I build dashboards that tell a clear story, so teams know what to do next.
 
 | Question | Tools | What I found |
 | --- | --- | --- |
+| [Should you buy a home or keep renting?](https://silnalu.github.io/#home-buying-tool) | Power BI, DAX | It ranks three homes in Tweed and the southern Gold Coast, and always shows renting beside them. |
+| [Is a 4-week oil change harming the engines?](https://silnalu.github.io/#fleet-oil) | Power BI, DAX | On dozers, graders and some loaders, yes: bad oil rose from 15% to 30%. They should go back to engine hours. |
 | [Who is likely to leave the company?](https://github.com/SILNALU/predicting-staff-turnover) | Python, scikit-learn | Three groups make up 90% of departures. A random forest finds 92% of leavers, with 4 false alarms. |
 | [How do casual riders and members use shared bikes?](https://github.com/SILNALU/bike-share-casual-vs-members) | R, tidyverse | Almost half of casual rides happen at the weekend, and they last almost three times longer. |
 | [Do people give up on fitness trackers after two weeks?](https://github.com/SILNALU/fitness-tracker-engagement) | R, tidyverse | One file said yes. A second one showed that 29 of 34 people wore it for 15 days or more. |
-
-**In progress, both in Power BI:**
-
-- Should a mine change engine oil by the calendar or by engine hours?
-- Is it better to buy or rent in Tweed and the southern Gold Coast?
 
 ## Certifications
 
